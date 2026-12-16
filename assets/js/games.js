@@ -8,13 +8,13 @@
  */
 window.CODELV8_GAMES = [
   {
-    id: "roi-rueang-mahanathi",
-    title: "ร้อยเรื่องมหานที",
+    id: "hundredroyal",
+    title: "HundredRoyal",
     subtitle: "3D Cinematic Turn-Based RPG",
     genre: ["RPG", "Turn-Based"],
     status: "dev",
     featured: true,
-    cover: "assets/img/games/roi-rueang-mahanathi.webp",
+    cover: "assets/img/games/hundredroyal.webp",
     accent: "#C9A227",
     summary:
       "RPG ผลัดตาแบบ 3v3 ที่ทุกท่าไม้ตายนำเสนอเหมือนฉากภาพยนตร์สั้น จัดทีมผู้ขับวิญญาณ ผสานพลังธาตุ และพลิกเกมด้วยการตัดสินใจทุกตา",
@@ -74,7 +74,7 @@ window.CODELV8_GAMES = [
     genre: ["Simulation", "Management"],
     status: "prototype",
     featured: false,
-    cover: "",
+    cover: "assets/img/games/wonderwood-park.webp",
     accent: "#7C5CFF",
     summary:
       "เกมบริหารสวนสนุก 3 มิติ สร้างเครื่องเล่น ตั้งราคา ดูแลแขก และขยายสวนสนุกในฝันของคุณ",
