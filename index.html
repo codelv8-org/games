@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CodeLV8 Games · Game Showcase</title>
+    <meta name="description" content="รวมผลงานเกมจากค่าย CodeLV8 เกม 3D บนเว็บ เล่นได้ทันทีในเบราว์เซอร์" />
+    <meta name="theme-color" content="#0b0d14" />
+    <meta property="og:title" content="CodeLV8 Games · Game Showcase" />
+    <meta property="og:description" content="รวมผลงานเกมจากค่าย CodeLV8 เกม 3D บนเว็บ เล่นได้ทันทีในเบราว์เซอร์" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/img/games/roi-rueang-mahanathi.webp" />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Sarabun:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="CodeLV8 Games หน้าแรก">
+        <span class="brand-mark" aria-hidden="true">LV8</span>
+        <span class="brand-name">CodeLV8 <b>Games</b></span>
+      </a>
+      <nav class="nav">
+        <a href="#games">เกมทั้งหมด</a>
+        <a href="#studio">เกี่ยวกับสตูดิโอ</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" id="hero" aria-label="เกมแนะนำ"></section>
+
+      <section class="section" id="games">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Showcase</p>
+            <h2>เกมของเรา</h2>
+          </div>
+          <div class="filters" role="tablist" aria-label="กรองตามสถานะ"></div>
+        </div>
+        <div class="grid" id="grid"></div>
+        <p class="empty" id="empty" hidden>ยังไม่มีเกมในหมวดนี้</p>
+      </section>
+
+      <section class="section studio" id="studio">
+        <div class="studio-card">
+          <p class="eyebrow">About</p>
+          <h2>CodeLV8 Game Studio</h2>
+          <p>
+            เราสร้างเกม 3D ที่เล่นได้ทันทีบนเบราว์เซอร์ ตั้งแต่บอร์ดเกมออนไลน์ไปจนถึง RPG แบบ Cinematic
+            ทุกเกมเป็นผลงานต้นฉบับของค่าย ออกแบบให้เปิดเล่นได้ทั้งคอมพิวเตอร์และมือถือ
+          </p>
+          <ul class="stats" id="stats"></ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© <span id="year"></span> CodeLV8. All rights reserved.</span>
+      <a href="https://github.com/codelv8-org/games" target="_blank" rel="noopener">GitHub</a>
+    </footer>
+
+    <dialog class="modal" id="modal" aria-labelledby="modal-title">
+      <div class="modal-body" id="modal-body"></div>
+    </dialog>
+
+    <script src="assets/js/games.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
